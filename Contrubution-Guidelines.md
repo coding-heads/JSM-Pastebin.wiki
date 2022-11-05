@@ -111,7 +111,3 @@ The [pull request](https://docs.github.com/en/pull-requests/collaborating-with-p
 3. If there is a preview deployment, always check it and click around. If there are changes to the front end application, test them out specifically. 
 
 4. If changes are significant, pull the code down and test it out yourself. This is a great way to understand how others develop and give things an in depth test. 
-
-## Questions❓
-
-Please create an issue on the project with `tag: question`. A developer should repsond to that issue within a couple of days. You can also post on the discord server [here](https://discord.gg/javascript-mastery-programming-coding-community-710138849350647871).
