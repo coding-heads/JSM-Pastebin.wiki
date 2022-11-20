@@ -7,6 +7,8 @@ Each ticket name will be prefixed with an emoji. This emoji represents they type
 | Emoji       | Type | Description | Branch Prefix |
 | ----------- | ---- | ----------- | ------------- |
 | ✏️           | Feature | A new feature or request. Actual coding will need to be done for this ticket. | `feat` |
+| 🧼          | Refactor | Fixing/Cleaning existing code | `ref` |
+| 🏗          | Enhancement | Improving an existing feature | `enh` |
 | 🔎          | Investigate | A new feature or issue needs to be investigated. No final coding will be done with this ticket. Instead, this ticket should produce a number of other feature tickets that are subsequently worked on. | `inv` |
 | 🐞          | Bug | A bug or issue with the code. | `bug` |
 | 🎨          | Design | A new design request. This will involve Figma or other mockup work, no coding. | N/A |
